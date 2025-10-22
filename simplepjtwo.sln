@@ -1,0 +1,60 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.Application", "simplepjtwo.Application\simplepjtwo.Application.csproj", "{D6E02A80-F9E0-45E5-A82E-4D27358C8709}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.Domain", "simplepjtwo.Domain\simplepjtwo.Domain.csproj", "{0E395F6A-F791-465F-9A36-3EF4269EF5B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.Infrastructure", "simplepjtwo.Infrastructure\simplepjtwo.Infrastructure.csproj", "{AA478C93-34A4-4DFC-ADE3-05FCC56DDDEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.WebApi", "simplepjtwo.WebApi\simplepjtwo.WebApi.csproj", "{720DE8F4-15F5-4E4C-A469-8474A28D76B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.Application.Tests", "Tests\simplepjtwo.Application.Tests\simplepjtwo.Application.Tests.csproj", "{1CE7E4E4-0E62-4102-8D68-8DA66B56D541}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.Infrastructure.Tests", "Tests\simplepjtwo.Infrastructure.Tests\simplepjtwo.Infrastructure.Tests.csproj", "{50F07399-7975-4549-B2BC-BFE3E24B006E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "simplepjtwo.WebApi.Tests", "Tests\simplepjtwo.WebApi.Tests\simplepjtwo.WebApi.Tests.csproj", "{54C99C7E-3E22-4327-A7B1-E4A66A54EF59}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6E02A80-F9E0-45E5-A82E-4D27358C8709}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6E02A80-F9E0-45E5-A82E-4D27358C8709}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6E02A80-F9E0-45E5-A82E-4D27358C8709}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6E02A80-F9E0-45E5-A82E-4D27358C8709}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E395F6A-F791-465F-9A36-3EF4269EF5B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E395F6A-F791-465F-9A36-3EF4269EF5B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E395F6A-F791-465F-9A36-3EF4269EF5B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E395F6A-F791-465F-9A36-3EF4269EF5B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA478C93-34A4-4DFC-ADE3-05FCC56DDDEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA478C93-34A4-4DFC-ADE3-05FCC56DDDEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA478C93-34A4-4DFC-ADE3-05FCC56DDDEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA478C93-34A4-4DFC-ADE3-05FCC56DDDEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{720DE8F4-15F5-4E4C-A469-8474A28D76B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{720DE8F4-15F5-4E4C-A469-8474A28D76B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{720DE8F4-15F5-4E4C-A469-8474A28D76B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{720DE8F4-15F5-4E4C-A469-8474A28D76B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CE7E4E4-0E62-4102-8D68-8DA66B56D541}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CE7E4E4-0E62-4102-8D68-8DA66B56D541}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CE7E4E4-0E62-4102-8D68-8DA66B56D541}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CE7E4E4-0E62-4102-8D68-8DA66B56D541}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50F07399-7975-4549-B2BC-BFE3E24B006E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50F07399-7975-4549-B2BC-BFE3E24B006E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50F07399-7975-4549-B2BC-BFE3E24B006E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50F07399-7975-4549-B2BC-BFE3E24B006E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54C99C7E-3E22-4327-A7B1-E4A66A54EF59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54C99C7E-3E22-4327-A7B1-E4A66A54EF59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54C99C7E-3E22-4327-A7B1-E4A66A54EF59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54C99C7E-3E22-4327-A7B1-E4A66A54EF59}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {107A12B3-EA4B-41E9-BEF4-B93D963D2A71}
+	EndGlobalSection
+EndGlobal
